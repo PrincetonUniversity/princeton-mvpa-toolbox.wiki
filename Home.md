@@ -13,7 +13,6 @@ You can read the archive or join the [public discussion mailing list](http://gro
   * [2006 Pittsburgh EBC Competition](ExpansionEBC.md)
 
 
-<a href='Hidden comment: 
 == Princeton links ==
 * [http://www.princeton.edu/neuroscience/ PNI]
 * [http://compmem.princeton.edu/ Computational Memory Lab]
@@ -25,4 +24,3 @@ You can read the archive or join the [public discussion mailing list](http://gro
 * [http://weblamp.princeton.edu/~psych/psychology/research/hasson/index.php Uri Hasson]
 * [http://weblamp.princeton.edu/~psych/psychology/research/turk-browne/index.php Nick Turk-Browne]
 * [http://www.princeton.edu/~matthewb/ Matt Botvinick]
-'></a>
