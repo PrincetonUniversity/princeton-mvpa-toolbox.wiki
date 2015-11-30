@@ -14,13 +14,13 @@ You can read the archive or join the [public discussion mailing list](http://gro
 
 
 == Princeton links ==
-* [http://www.princeton.edu/neuroscience/ PNI]
-* [http://compmem.princeton.edu/ Computational Memory Lab]
-* [http://weblamp.princeton.edu/~psych/psychology/research/cohen/index.php Jonathan Cohen]
+* [PNI](http://www.princeton.edu/neuroscience/)
+* [Computational Memory Lab](http://compmem.princeton.edu/)
+* [Jonathan Cohen](http://weblamp.princeton.edu/~psych/psychology/research/cohen/index.php)
 * [http://weblamp.princeton.edu/~psych/psychology/research/norman/index.php Ken Norman]
 * [http://dfd.dartmouth.edu/directory/show/427 Jim Haxby]
 * [http://www.princeton.edu/~ramadge/ Peter Ramadge]
 * [http://www.pacm.princeton.edu/~ingrid/ Ingrid Daubechies]
 * [http://weblamp.princeton.edu/~psych/psychology/research/hasson/index.php Uri Hasson]
 * [http://weblamp.princeton.edu/~psych/psychology/research/turk-browne/index.php Nick Turk-Browne]
-* [http://www.princeton.edu/~matthewb/ Matt Botvinick]
+* [http://www.princeton.edu/~matthewb/ Matt Botvinick]1
