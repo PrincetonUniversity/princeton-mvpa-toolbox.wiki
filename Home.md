@@ -13,7 +13,7 @@ You can read the archive or join the [public discussion mailing list](http://gro
   * [2006 Pittsburgh EBC Competition](ExpansionEBC.md)
 
 
-== Princeton links ==
+## Princeton links
 * [PNI](http://www.princeton.edu/neuroscience/)
 * [Computational Memory Lab](http://compmem.princeton.edu/)
 * [Jonathan Cohen](http://weblamp.princeton.edu/~psych/psychology/research/cohen/index.php)
