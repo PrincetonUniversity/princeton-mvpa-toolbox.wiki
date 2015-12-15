@@ -1,5 +1,5 @@
-  * [Welcome Page](Main.md)
-    * [MVPA Introduction](Introduction.md)
+  * [Welcome Page](Main)
+    * [MVPA Introduction](Introduction)
     * [New News and Updates](NewsAndUpdates.md)
     * [What is the Toolbox](WhatIsTheToolbox.md)
   * [Toolbox Setup](Setup.md)
