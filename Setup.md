@@ -1,17 +1,10 @@
 # Princeton multi-voxel pattern analysis setup and installation guide #
 
----
-
-> 
-
-
----
-
 ## Before you begin ##
 
 ### Compatibility and requirements ###
 
-Almost all of the testing for the toolbox has been using Matlab [R14](https://code.google.com/p/princeton-mvpa-toolbox/source/detail?r=14) (version 7) on Linux and Mac OS X, though we don't anticipate any major roadblocks getting things to work on other operating systems. One user has reported that a few minor tweaks are necessary to get things working for version 6.5, and so we advise using version 7 wherever possible. Currently, none of the scripts require the Java Virtual Machine. Please [contact us](mailto:mvpa-toolbox@googlegroups.com) if you notice any compatibility issues.
+Almost all of the testing for the toolbox has been using Matlab R14 (version 7) on Linux and Mac OS X, though we don't anticipate any major roadblocks getting things to work on other operating systems. One user has reported that a few minor tweaks are necessary to get things working for version 6.5, and so we advise using version 7 wherever possible. Currently, none of the scripts require the Java Virtual Machine. Please [contact us](mailto:mvpa-toolbox@googlegroups.com) if you notice any compatibility issues.
 
 Update: Keith Bartley has written [OctaveMVPA](https://github.com/bartleyneuro/OctaveMVPA), a port to Octave (for those without Matlab licenses).
 
