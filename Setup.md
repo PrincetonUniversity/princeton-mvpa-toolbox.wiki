@@ -21,7 +21,7 @@ There are two parts to download: the scripts and the sample dataset. You only re
 
 ## Installation ##
 ### Unpack the toolbox scripts ###
-[Clone](https://help.github.com/articles/cloning-a-repository/) or [http://stackoverflow.com/questions/6466945/fastest-way-to-download-a-github-project](download & unzip) the [princeton-mvpa-toolbox](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox) GitHub repository.
+[Clone](https://help.github.com/articles/cloning-a-repository/) or [download & unzip](http://stackoverflow.com/questions/6466945/fastest-way-to-download-a-github-project) the [princeton-mvpa-toolbox GitHub repository](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox).
 
 This will create various directories:
 
@@ -32,7 +32,7 @@ This will create various directories:
   1. _progress_, changelogs, planned improvements etc. ' no actual functionality here
   1. _montage kas, scripts by Keith Schneider for making montage views of fMRI data_
 
-_core_ is the one with all the toolbox scripts, and _/docs_ contains all the documentation, including a copy of this file. See 'What is the toolbox_ in the ["MVPA manual"] for more detailed information about the other directories.
+_core_ is the one with all the toolbox scripts. See 'What is the toolbox_ in the ["MVPA manual"] for more detailed information about the other directories.
 
 ### Unpack the sample dataset ###
 You're also going to need to store a copy of the sample dataset files: just unpack the afni\_set.tar.gz file as before, and it should create a tutorial\_easy directory containing some AFNI _.BRIK_, _.HEAD_ and Matlab _.mat_ files.  Alternatively you can use the nifti\_set or analyze\_set to run tutorial\_easy\_spm for those file formats.
