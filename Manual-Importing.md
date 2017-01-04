@@ -4,7 +4,7 @@ The idea is that eventually the toolbox will be able to import from multiple sou
 
 It's worth noting that AFNI is free, multi-platform and supports the NIfTI-1 data format, which is intended to facilitate this kind of thing. You might be able to use AFNI as a kind of bridge from your analysis software to Matlab.
 
-See also: [exporting](#_Exporting)
+See also: [exporting](Manual-Exporting)
 
 
 ## From AFNI ##
