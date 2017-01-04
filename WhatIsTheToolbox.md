@@ -11,12 +11,12 @@ Note: we have made no efforts to check that the sample data set is valid or that
 
 #### Tutorial and accompanying script ####
 
-Sample script ([tutorial\_easy.m](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox/blob/master/core/tutorial_easy.m)) that runs a basic analysis of the Haxby et al. dataset. This is accompanied by a [line-by-line description](TutorialIntro.md) of what's going on - this tutorial is the very best place to start with the toolbox.
+Sample script ([tutorial\_easy.m](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox/blob/master/core/tutorial_easy.m)) that runs a basic analysis of the Haxby et al. dataset. This is accompanied by a [line-by-line description](TutorialIntro) of what's going on - this tutorial is the very best place to start with the toolbox.
 
 
 #### Documentation ####
 
-The _docs_ subdirectory includes beautified html versions of the m-files, but this [online wiki](Main.md) is really the best place to look.
+The _docs_ subdirectory includes beautified html versions of the m-files, but this [online wiki](Main) is really the best place to look.
 
 
 #### Mathworks toolboxes ####
@@ -40,12 +40,12 @@ The Mathworks [Neural Networks](http://www.mathworks.com/products/neuralnet/) to
 
 #### External bundled packages ####
 
-We have been generously allowed to bundle the following packages by their authors. Although we have done some minimal testing, we haven't made any serious efforts to scrutinize their innards ' please [let us know](ContactDetails.md) if you find a bug in them, but don't hold us responsible.
+We have been generously allowed to bundle the following packages by their authors. Although we have done some minimal testing, we haven't made any serious efforts to scrutinize their innards ' please [let us know](ContactDetails) if you find a bug in them, but don't hold us responsible.
 
 
 ##### AFNI-Matlab #####
 
-We rely heavily on [Ziad Saad's](http://afni.nimh.nih.gov/sscc/ziad) [AFNI-Matlab](http://afni.nimh.nih.gov/afni/matlab) toolbox for all of the [importing from](#_From_AFNI.md) and [exporting to](ManualExporting#To_AFNI.md) AFNI.
+We rely heavily on [Ziad Saad's](http://afni.nimh.nih.gov/sscc/ziad) [AFNI-Matlab](http://afni.nimh.nih.gov/afni/matlab) toolbox for all of the [importing from](ManualImporting#From_AFNI) and [exporting to](ManualExporting#To_AFNI) AFNI.
 
 
 ##### Netlab #####
@@ -65,4 +65,4 @@ The [Subversion](http://subversion.tigris.org/) (SVN) version control system is 
 
 ##### Montage #####
 
-We use Keith Schneider's montage library for visualizing brain maps. See [Visualization Tutorial](TutorialVisualization.md).
+We use Keith Schneider's montage library for visualizing brain maps. See [Visualization Tutorial](TutorialVisualization).
