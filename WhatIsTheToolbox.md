@@ -45,7 +45,7 @@ We have been generously allowed to bundle the following packages by their author
 
 ##### AFNI-Matlab #####
 
-We rely heavily on [Ziad Saad's](http://afni.nimh.nih.gov/sscc/ziad) [AFNI-Matlab](http://afni.nimh.nih.gov/afni/matlab) toolbox for all of the [importing from](ManualImporting#From_AFNI) and [exporting to](ManualExporting#To_AFNI) AFNI.
+We rely heavily on [Ziad Saad's](http://afni.nimh.nih.gov/sscc/ziad) [AFNI-Matlab](http://afni.nimh.nih.gov/afni/matlab) toolbox for all of the [importing from](Manual-Importing#From_AFNI) and [exporting to](Manual-Exporting#To_AFNI) AFNI.
 
 
 ##### Netlab #####
