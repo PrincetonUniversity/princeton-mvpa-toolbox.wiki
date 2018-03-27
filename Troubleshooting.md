@@ -1,7 +1,3 @@
-# Advanced Manual #
-
-
-
 # Troubleshooting, common errors and debugging #
 
 ## Undefined function or variable ##
