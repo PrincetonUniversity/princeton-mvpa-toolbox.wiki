@@ -11,13 +11,14 @@ Update: Keith Bartley has written [OctaveMVPA](https://github.com/bartleyneuro/O
 The default ANOVA and zscoring functionality require the Matlab Stats toolbox, although home-grown alternatives have been provided instead for your use. Likewise, the default backpropagation classifier needs the Neural Networks toolbox, but we have bundled the Netlab open source toolbox that you can use instead. See the 'Mathworks toolboxes' and 'External bundled packages' in the [Manual](Manual.md) for more information.
 
 ### Downloading the toolbox ###
+
 The latest version can always be found at:
 
 https://github.com/PrincetonUniversity/princeton-mvpa-toolbox
 
 See the contact details in the [Manual](Manual.md) for more information about mailing lists.
 
-There are two parts to download: the scripts and the sample dataset. You only really need the sample dataset if you want to try running through the tutorial (highly recommended).
+There are two parts to download: the scripts and the [sample dataset](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox/releases/tag/data-sets). You only really need the sample dataset if you want to try running through the tutorial (highly recommended).
 
 ## Installation ##
 ### Unpack the toolbox scripts ###
@@ -35,7 +36,7 @@ This will create various directories:
 _core_ is the one with all the toolbox scripts. See 'What is the toolbox_ in the ["MVPA manual"] for more detailed information about the other directories.
 
 ### Unpack the sample dataset ###
-You're also going to need to store a copy of the sample dataset files: just unpack the afni\_set.tar.gz file as before, and it should create a tutorial\_easy directory containing some AFNI _.BRIK_, _.HEAD_ and Matlab _.mat_ files.  Alternatively you can use the nifti\_set or analyze\_set to run tutorial\_easy\_spm for those file formats.
+You're also going to need to store a copy of the [sample dataset](https://github.com/PrincetonUniversity/princeton-mvpa-toolbox/releases/tag/data-sets) files: just unpack the afni\_set.tar.gz file as before, and it should create a tutorial\_easy directory containing some AFNI _.BRIK_, _.HEAD_ and Matlab _.mat_ files.  Alternatively you can use the nifti\_set or analyze\_set to run tutorial\_easy\_spm for those file formats.
 
 ### Set the Matlab paths ###
 Now you need to set your paths, so that when you run matlab, it will know about the toolbox m-files. One easy way is create a _startup.m_ in _~/matlab_ that Matlab will run every time it opens, and add the _addpath_ command to that.
