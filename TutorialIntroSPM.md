@@ -4,11 +4,9 @@
 ---
 
 ## Getting SPM files ##
-The SPM Read/Write functions are included in both the V 1.0 release of MVPA and the [SVN](SVN.md) version of MVPA, If you wish to use nifti files you will need the [SVN](SVN.md) checkout version of MVPA.
+The SPM Read/Write functions are included in the V 1.0 release of MVPA. The latest version is in this Git repo.
 
 There are now two sets of data for this version of tutorial easy, one for [Nifti](http://www.csbmb.princeton.edu/mvpa/downloads/nifti_set.tar.gz) and a second for [Analyze](http://www.csbmb.princeton.edu/mvpa/downloads/analyze_set.tar.gz) formatted data.
-
-[SVN](SVN.md)
 
 ## Introduction ##
 This tutorial is based on TutorialIntro, but uses ANALYZE/SPM import/export functions and data. This is '''not a complete tutorial''' - it assumes that you've already run TutorialIntro with the AFNI sample data (or at least read it through), and now you want to run things with the sample ANALYZE data instead.
