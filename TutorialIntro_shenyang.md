@@ -5,7 +5,7 @@
 
 
 ---
-
+**This tutorial is edited based on _TutorialIntro_ and _TutorialIntroSPM_ to provide a guide through the lab session on multivariate pattern analysis (MVPA) on 2/20/2022. Please use the accompanying tutorial script ----- tbd.**
 
 ## Introduction ##
 
