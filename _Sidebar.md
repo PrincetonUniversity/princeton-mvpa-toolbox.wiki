@@ -10,7 +10,6 @@
   * [Tutorials](Tutorials)
     * [Intro Tutorial](TutorialIntro)
       * [SPM based Intro](TutorialIntroSPM)
-      * [Tutorial for fMRI class MVPA lab 2/10/2022](TutorialIntro_shenyang)
     * [Advanced Tutorial](TutorialAdv)
     * [Averaging Tutorial](TutorialAvg)
     * [Using AFNI GLM for Voxel Selection](TutorialAfniGlm)
